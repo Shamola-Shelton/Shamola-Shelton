@@ -13,7 +13,7 @@ Full-stack developer building web apps and mobile apps with **JavaScript/TypeScr
 ## 🚀 Featured projects
 - **[ShelNovaLabs](https://github.com/Shamola-Shelton/ShelNovaLabs)**: the website for ShelNova Labs, a product studio in Nairobi building mobile apps, games, websites, and AI tools. Built with Next.js, React, TypeScript, and Tailwind CSS. Live at [shelnovalabs.com](https://shelnovalabs.com).
 - **[Green Nexus](https://github.com/WillyKyeni3/Green-Nexus)**: a sustainability platform for tracking activities, estimating carbon footprint, and scanning waste with AI for recycling guidance. Built with Next.js and Flask, as a team project. I built the Activity page and the AI Marketplace.
-- **[ai-interview](https://github.com/Shamola-Shelton/ai-interview)**: a Flutter app for practising job interviews. It transcribes mock interview questions, then either coaches your spoken answer or gives a tailored model answer to rehearse. Uses on-device speech recognition and the Groq LLM API. For rehearsal only, not real interviews.
+- **[ai-interview](https://github.com/Shamola-Shelton/ai-interview)**: a Flutter app for practising job interviews. It transcribes mock interview questions, then either coaches your spoken answer or gives a tailored model answer to rehearse. Uses on-device speech recognition, and calls Gemini and Groq models through its own backend, which falls back between them when one is busy. For rehearsal only, not real interviews.
 - **[Ludo: Heist Battle Royale](https://github.com/Shamola-Shelton/ludo)**: a 2.5D mobile game built in Godot 4, with a server-authoritative TypeScript and Fastify backend on Google Cloud Run and Firebase. Supports 1v1 and 4-player matches.
 
 ## 📚 Other public projects
