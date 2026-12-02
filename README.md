@@ -19,5 +19,11 @@ Full-stack developer building web apps and mobile apps with **JavaScript/TypeScr
 ## 📚 Other public projects
 - **[Habit Tracker MVP](https://github.com/Shamola-Shelton/phase-2-final-project-habit-tracker)**: a Next.js app for creating habits, tracking them over a 7-day grid, and viewing streaks. A bootcamp group project.
 
+## 🔒 Private projects
+These are private repositories. Descriptions are shown without links.
+- **Tea254**: a Flutter campus social app for Kenyan university students, with anonymous confessions, live trivia contests, and direct messages.
+- **jobfind**: a Flutter and Firebase job-search assistant that uses AI to help with applications.
+- **Puppy Sudoku (PupGrid)**: a dog-themed logic puzzle game for Android and iOS.
+
 ## 📫 Contact
 - Email: shamolashelton@gmail.com
