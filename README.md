@@ -24,6 +24,7 @@ These are private repositories. Descriptions are shown without links.
 - **Tea254**: a Flutter campus social app for Kenyan university students, with anonymous confessions, live trivia contests, and direct messages.
 - **jobfind**: a Flutter and Firebase job-search assistant that uses AI to help with applications.
 - **Puppy Sudoku (PupGrid)**: a dog-themed logic puzzle game for Android and iOS.
+- **Matatu Empire**: a Unity and Blender game where you run a Kenyan matatu business, driving routes, collecting fares, and growing a fleet.
 
 ## 📫 Contact
 - Email: shamolashelton@gmail.com
