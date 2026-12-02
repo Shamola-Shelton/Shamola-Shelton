@@ -4,7 +4,9 @@ Full-stack developer building web apps and mobile apps with **JavaScript/TypeScr
 
 ## 🔧 Stack
 - **Web:** React, Next.js, TypeScript, Tailwind CSS
-- **Mobile and games:** Flutter (Dart), Godot 4, React Native
+- **Mobile:** Flutter (Dart), React Native
+- **Game engines:** Unity (C#), Godot 4
+- **3D:** Blender
 - **Backend:** Python, Flask, SQLAlchemy, Node.js (Fastify, NestJS)
 - **Tools:** Git, GitHub, Firebase, Vercel, Render
 
